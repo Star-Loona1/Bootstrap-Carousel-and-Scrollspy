@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Bootstrap Scrollspy</title>
+    <style>
+        body{
+            position: relative;
+        }
+        p{
+            font-size: 18px;
+        }
+        #section1{
+            padding-top: 50px; height: 500px; color: white; background-color: orange;
+        }
+        #section2{
+            padding-top: 50px; height: 500px; color: olivedrab; background-color: white;
+        }
+        #section3{
+            padding-top: 50px; height: 500px; color: beige; background-color: olivedrab;
+        }
+        r{
+            font-size: 25px; font-family: monospace; color: mediumblue;
+        }
+        r::after{
+            content:"💻"
+        }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">Codingal</a>
+            </div>
+            <div>
+        <div class="collapse navbar-collapse" id="#myNavbar">
+            <ul class="nav navbar-nav">
+                <li><a href="#section1">Section 1</a></li>
+                <li><a href="#section2">Section 2</a></li>
+                <li><a href="#section3">Section 3</a></li>
+            </ul>
+        </div>
+      </div>
+    </div>
+    </nav>
+
+    <div id="section1" class="container-fluid">
+        <h1>Section 1</h1>
+        <h3>Codingal</h3>
+        <h5>Coding is on a mission to inspire school kids to fall in love with coding. Coding is proven to develop creativity, logical thinking and problem solving skills in kids. Coding is an essential skill of the future and more than 60% of all jobs in STEM-related fields require knowledge of code. Kids who start learn to code ata ayoung age are guaranteed to become leaders, creators and entrepreneurs of the future.</h5>
+
+        <p>Scroll this section.</p>
+
+    </div>
+    <div id="#section2" class="container-fluid">
+        <h1>Section 2</h1>
+        <h3>Codingal</h3>
+        <h5>Vivek Prakash and Satyam Baranwal are the founders of Codingal.</h5>
+
+        <p>Scroll this section.</p>
+
+    </div>
+
+    <div id="#section3" class="container-fluid">
+        <h1>Section 3</h1>
+        <h3>Codingal</h3>
+        <h5><b><mark style="color: teal;">Codingal</mark></b> is a live, online after-school platform
+            that offers coding classes for kids and teens, focusing on live,
+            interactive lessons led by expert instructors with Computer Science backgrounds. <br><br>
+            The platform helps young learners
+            develop coding skills through project-based learning, where they build apps, games, and websites to foster <code>
+            creativity
+            and problem-solving skills.</code> Codingal aims to provide personalized education using both human and AI tutors and
+            offers
+            one-on-one or small group classes.<br><br>
+
+            <ol><h1>Key features of Codingal:</h1><br>
+            <li><r>Live, Interactive Classes:</r> Students participate in live lessons with real-time interaction.</li><br><br>
+            <li><r>Expert Instructors:</r> All instructors have Computer Science degrees and undergo rigorous training.</li><br>
+            <li><r>Personalized Learning:</r> The platform offers both 1:1 private lessons and small group classes, tailoring the
+            learning path
+            to the student's needs.</li><br>
+            <li><r>Project-Based Learning:</r> Students learn by creating projects like apps, games, and websites.</li><br>
+            <li><r>AI and Human Tutors:</r> A combination of human and AI tutors is used to provide a personalized educational
+            experience.</li><br>
+            <li><r>Focus on Future Skills:</r> The platform aims to prepare children for future careers in technology,
+            entrepreneurship, and
+            science by teaching essential coding skills.</li></ol><br><br>
+
+            <h1>How it works:</h1><br>
+            <ol>
+            <li><r>Enrollment</r>:<b> Parents can sign up for Codingal courses for their children.</li></b><br>
+            <li><r>Free Trial</r>: <b>Kids can often try a free coding class to get started.</b>
+            <li><r>Learning</r>:<b> Students attend classes, which can be private or in small groups, to learn to code.</b></li><br>
+            <li><r>Building Projects</r>: <b>Children apply their knowledge by building various projects.</h5></b></li><br>
+        </ol>
+    
+        <p>Scroll this section.</p>
+    
+    </div>
+</body>
+</html>
